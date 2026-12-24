@@ -1,34 +1,25 @@
-# careertrack-internship-portal
-AI-powered Internship and Job Portal
-careertrack-internship-portal/
-│
-├── frontend/
-│   └── README.md
-│
-├── backend/
-│   └── README.md
-│
-├── README.md
-│
-└── .gitignore
+
 # CareerTrack – AI-Powered Internship and Job Portal
 
-## 📌 Project Description
-CareerTrack is an AI-powered Internship and Job Portal designed to help students discover suitable internships and job opportunities based on their skills, interests, and career goals.
+AI-powered Internship and Job Portal
 
-## 🎯 Objectives
+## Project Description
+CareerTrack helps students discover suitable internships and job opportunities based on their skills, interests, and career goals.
+
+## Objectives
 - Help students find internship opportunities.
 - Explore suitable job openings.
 - Provide AI-powered career recommendations.
-- Make career planning easier for students.
+- Make career planning easier.
 
-## 💻 Technologies Used
+## Tech Stack
 
 ### Frontend
 - React.js
 - HTML5
 - CSS3
 - JavaScript
+- Tailwind CSS
 
 ### Backend
 - Node.js
@@ -38,31 +29,44 @@ CareerTrack is an AI-powered Internship and Job Portal designed to help students
 ### Database
 - MongoDB
 
-## ✨ Key Features
+### Authentication
+- JWT
+
+### AI Integration
+- OpenAI API
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+## Core Features
 - Student Registration and Login
 - Internship Search
 - Job Search
 - AI-Based Recommendations
 - Student Dashboard
 
-## 📂 Project Structure
-
+## Project Structure
 ```text
 careertrack-internship-portal/
-│
 ├── frontend/
 │   └── README.md
-│
 ├── backend/
 │   └── README.md
-│
+├── dist/
+│   └── .gitkeep
+├── .next/
+│   └── .gitkeep
 ├── README.md
-│
 └── .gitignore
 ```
 
-## ⚙️ Project Status
+## Setup — coming soon
+
+Installation and setup instructions will be added soon.
+
+## Project Status
 Currently in Development.
 
-## 👩‍💻 Developer
+## Developer
 Bhawana Chand
