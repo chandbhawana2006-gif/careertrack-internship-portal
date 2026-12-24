@@ -1,6 +1,14 @@
-
+# Node defaults
 node_modules/
 .env
 .DS_Store
+
+# Build folders
 dist/
 .next/
+
+# Keep required placeholder files
+!dist/
+!dist/.gitkeep
+!.next/
+!.next/.gitkeep
